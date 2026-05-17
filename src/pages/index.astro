@@ -1,11 +1,572 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import pasFoto from '../assets/pas_foto.jpeg';
+import { Icon } from 'astro-icon/components';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Yusril Miftahul Rizky — Fullstack Web Developer" description="Portfolio personal Astro dengan layout bento, pengalaman, dan kontak profesional.">
+  <div class="page">
+    <div class="bento">
+
+      <!-- HERO -->
+      <div class="card card-hero">
+        <div class="hero-content">
+          <p class="hero-label">selamat datang</p>
+          <h1 class="hero-name">Yusril <span>Miftahul Rizky</span></h1>
+          <p class="hero-role">
+            <strong>Fullstack Web Developer</strong> — siswa SMK RPL dengan pengalaman
+            praktik industri di PT Dirgantara Indonesia. Terampil dalam membangun aplikasi
+            web end-to-end, berorientasi detail dan solutif.
+          </p>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/Yusril0956" target="_blank" rel="noreferrer noopener" class="btn-social">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.579.688.481C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            GitHub
+          </a>
+          <a href="mailto:miftahulyusril3@gmail.com" class="btn-social">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            Email
+          </a>
+          <a href="tel:08987161241" class="btn-social">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.72-.72a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Telepon
+          </a>
+          <a href="mailto:miftahulyusril3@gmail.com" class="btn-social btn-cta">
+            Hubungi Saya →
+          </a>
+        </div>
+      </div>
+
+      <!-- FOTO -->
+      <div class="card card-foto">
+        <div class="foto-frame">
+          <div class="foto-placeholder">
+            <img src={pasFoto.src} alt="Foto Profil" />
+          </div>
+        </div>
+        <p class="foto-name">Yusril M. Rizky</p>
+        <p class="foto-loc">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Bandung, Jawa Barat
+        </p>
+      </div>
+
+      <!-- STATUS -->
+      <div class="card card-status">
+        <div>
+          <p class="status-label">Ketersediaan</p>
+          <p class="status-dot" style="margin-top:0.5rem">
+            <span class="dot"></span>
+            Terbuka untuk Peluang
+          </p>
+        </div>
+        <div>
+          <p class="status-avail">
+            Aktif mencari peluang magang atau kontribusi proyek sebagai <strong style="color:var(--paper)">Fullstack Developer</strong>.
+          </p>
+          <span class="avail-badge">Siap Bergabung</span>
+        </div>
+      </div>
+
+      <!-- KEAHLIAN -->
+      <div class="card card-skills">
+        <p class="card-title">Keahlian Teknis</p>
+        <div class="skills-wrap">
+          <span class="skill-tag accent"><Icon name="simple-icons:laravel" width="16" height="16" />Laravel</span>
+          <span class="skill-tag accent"><Icon name="simple-icons:php" width="16" height="16" />PHP</span>
+          <span class="skill-tag"><Icon name="simple-icons:javascript" width="16" height="16" />JavaScript</span>
+          <span class="skill-tag"><Icon name="simple-icons:html5" width="16" height="16" />HTML5</span>
+          <span class="skill-tag teal"><Icon name="simple-icons:tailwindcss" width="16" height="16" />TailwindCSS</span>
+          <span class="skill-tag teal"><Icon name="simple-icons:bootstrap" width="16" height="16" />Bootstrap</span>
+          <span class="skill-tag"><Icon name="simple-icons:mysql" width="16" height="16" />MySQL</span>
+          <span class="skill-tag"><Icon name="simple-icons:git" width="16" height="16" />Git</span>
+          <span class="skill-tag"><Icon name="simple-icons:github" width="16" height="16" />GitHub</span>
+          <span class="skill-tag"><Icon name="simple-icons:canva" width="16" height="16" />Canva</span>
+          <span class="skill-tag"><Icon name="simple-icons:astro" width="16" height="16" />Astro</span>
+        </div>
+      </div>
+
+      <!-- PENGALAMAN -->
+      <div class="card card-exp">
+        <p class="card-title">Pengalaman</p>
+        <div class="exp-list">
+
+          <div class="exp-item">
+            <p class="exp-period">Agu – Okt 2025 · PKL</p>
+            <p class="exp-role">Web Developer Intern</p>
+            <p class="exp-company">PT Dirgantara Indonesia (Persero) — Divisi Teknologi Informasi</p>
+            <ul class="exp-desc">
+              <li>Membangun aplikasi web full-stack dari awal menggunakan Laravel, PHP, Bootstrap, dan MySQL.</li>
+              <li>Mengimplementasikan fitur CRUD, manajemen sesi, dan integrasi basis data relasional.</li>
+              <li>Melakukan inventarisasi dan pemeliharaan aset perangkat keras komputer di lingkungan kantor.</li>
+            </ul>
+          </div>
+
+          <div class="exp-item teal-dot">
+            <p class="exp-period">2022 – 2025 · Freelance</p>
+            <p class="exp-role">Administrator, Game Designer & UI Scripter</p>
+            <p class="exp-company">Komunitas Online — Server GTA SA:MP</p>
+            <ul class="exp-desc">
+              <li>Mengelola dan memoderasi komunitas online aktif dengan ratusan anggota.</li>
+              <li>Membuat elemen UI (textdraw) menggunakan bahasa scripting PAWN.</li>
+              <li>Mapping 3D server dengan Texture Studio; mendesain materi promosi visual di Canva.</li>
+              <li>Mengelola transaksi top-up pengguna secara akurat, menghasilkan pendapatan mandiri.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PENDIDIKAN -->
+      <div class="card card-edu">
+        <p class="card-title">Pendidikan</p>
+        <div>
+          <div class="edu-logo">
+            <Icon name="mdi:school" width="28" height="28" />
+          </div>
+          <p class="edu-school" style="margin-top:0.75rem">SMK Mutiara Bandung</p>
+          <p class="edu-major">Rekayasa Perangkat Lunak (RPL)</p>
+          <span class="edu-year">2023 – 2026</span>
+        </div>
+        <hr class="divider" />
+        <div>
+          <p class="card-title" style="margin-bottom:0.5rem">Sertifikasi</p>
+          <div class="cert-item">
+            <p class="cert-title">Sertifikat Kerja Praktik Industri</p>
+            <p class="cert-issuer">PT Dirgantara Indonesia · 2025</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- KONTAK -->
+      <div class="card card-contact">
+        <p class="contact-cta">Punya proyek? <br />Mari berkolaborasi.</p>
+        <div class="contact-list">
+          <a href="mailto:miftahulyusril3@gmail.com" class="contact-row">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            </span>
+            miftahulyusril3@gmail.com
+          </a>
+          <a href="tel:08987161241" class="contact-row">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.72-.72a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            0898 7161 241
+          </a>
+          <a href="https://github.com/Yusril0956" target="_blank" rel="noreferrer noopener" class="contact-row">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.579.688.481C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            </span>
+            github.com/Yusril0956
+          </a>
+          <span class="contact-row">
+            <span class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            Bandung, Jawa Barat, Indonesia
+          </span>
+        </div>
+      </div>
+
+      <!-- BAHASA -->
+      <div class="card card-xxx">
+        
+      </div>
+
+      <!-- SOFT SKILLS -->
+      <div class="card card-soft">
+        <p class="card-title">Soft Skills</p>
+        <div class="soft-list">
+          <span class="soft-item"><span class="soft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v7"/><path d="M8.5 8.5l7 7"/><path d="M15.5 8.5l-7 7"/></svg></span> Problem Solving</span>
+          <span class="soft-item"><span class="soft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="10" r="3"/><circle cx="17" cy="10" r="3"/><path d="M4 20c1.5-2 4.5-3 7.5-3s6 1 7.5 3"/></svg></span> Kerja Tim</span>
+          <span class="soft-item"><span class="soft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l-4 4 4 4"/><path d="M17 7l4 4-4 4"/><path d="M3 11h18"/></svg></span> Adaptabilitas</span>
+          <span class="soft-item"><span class="soft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4l-4-4V6a2 2 0 0 1 2-2z"/></svg></span> Komunikasi</span>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="card card-footer">
+        <p class="footer-copy">© 2026 · <span>Yusril Miftahul Rizky</span></p>
+        <div class="footer-links">
+          <a href="mailto:miftahulyusril3@gmail.com">Email</a>
+          <a href="https://github.com/Yusril0956" target="_blank" rel="noreferrer noopener">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <style is:global>
+    :root {
+      --ink: #0d1117;
+      --paper: #f0ebe0;
+      --muted: rgba(240,235,224,0.45);
+      --dimmed: rgba(240,235,224,0.18);
+      --card-bg: rgba(255,255,255,0.04);
+      --card-border: rgba(255,255,255,0.08);
+      --card-hover: rgba(255,255,255,0.07);
+      --accent: #f59e0b;
+      --accent-dim: rgba(245,158,11,0.15);
+      --accent-glow: rgba(245,158,11,0.08);
+      --teal: #2dd4bf;
+      --teal-dim: rgba(45,212,191,0.12);
+      --radius-sm: 12px;
+      --radius: 18px;
+      --radius-lg: 24px;
+      --sans: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+      --serif: 'Instrument Serif', Georgia, serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background:
+        radial-gradient(ellipse 80% 50% at 20% -10%, rgba(38,51,70,0.8), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 110%, rgba(245,158,11,0.04), transparent),
+        linear-gradient(180deg, #111722 0%, #0d1117 60%, #0a0f18 100%);
+      color: var(--paper);
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.022) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.022) 1px, transparent 1px);
+      background-size: 72px 72px;
+      mask-image: radial-gradient(ellipse 90% 90% at center, black 20%, transparent 80%);
+    }
+
+    .page {
+      position: relative; z-index: 1;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-template-rows: auto;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      overflow: hidden;
+      position: relative;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      border-color: rgba(255,255,255,0.13);
+    }
+
+    .card-hero {
+      grid-column: 1 / 9;
+      grid-row: 1;
+      padding: 2rem;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem;
+      min-height: 220px;
+    }
+    .card-hero::after {
+      content: '';
+      position: absolute; inset: 0; z-index: 0;
+      background: radial-gradient(ellipse 70% 80% at 90% 50%, rgba(245,158,11,0.06), transparent);
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 1; }
+    .hero-label {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--accent); font-weight: 600; margin-bottom: 0.75rem;
+      display: flex; align-items: center; gap: 0.5rem;
+    }
+    .hero-label::before {
+      content: ''; display: inline-block;
+      width: 18px; height: 1.5px; background: var(--accent);
+    }
+    .hero-name {
+      font-family: var(--serif); font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 400; line-height: 1.1; margin-bottom: 0.6rem;
+      color: var(--paper);
+    }
+    .hero-name span { font-style: italic; }
+    .hero-role {
+      font-size: 0.95rem; color: var(--muted); line-height: 1.6;
+      max-width: 480px;
+    }
+    .hero-role strong { color: var(--paper); font-weight: 600; }
+
+    .hero-socials { position: relative; z-index: 1; display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-social {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 8px 16px; border-radius: 100px;
+      border: 1px solid var(--card-border);
+      font-size: 12.5px; font-weight: 500; color: var(--paper);
+      text-decoration: none; font-family: var(--sans);
+      transition: all 0.18s ease; cursor: pointer; background: transparent;
+    }
+    .btn-social:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-social svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .btn-cta {
+      background: var(--accent); color: #0d1117;
+      border-color: var(--accent); font-weight: 700;
+      padding: 9px 20px;
+    }
+    .btn-cta:hover { background: #fbbf24; border-color: #fbbf24; color: #0d1117; }
+
+    .card-foto {
+      grid-column: 9 / 13;
+      grid-row: 1;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1rem; text-align: center;
+      min-height: 220px;
+      padding: 1.5rem;
+    }
+    .foto-frame {
+      width: 110px; height: 140px; border-radius: 14px;
+      overflow: hidden; border: 2px solid var(--card-border);
+      background: rgba(255,255,255,0.06);
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .foto-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .foto-placeholder {
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+      color: var(--muted); font-size: 11px;
+    }
+    .foto-placeholder svg { width: 28px; height: 28px; opacity: 0.4; }
+    .foto-name {
+      font-size: 13px; font-weight: 600; color: var(--paper);
+      line-height: 1.3;
+    }
+    .foto-loc {
+      font-size: 11px; color: var(--muted);
+      display: flex; align-items: center; gap: 4px; justify-content: center;
+    }
+    .foto-loc svg { width: 11px; height: 11px; }
+
+    .card-status {
+      grid-column: 1 / 5;
+      grid-row: 2;
+      display: flex; flex-direction: column; justify-content: space-between;
+      gap: 1rem; padding: 1.5rem;
+    }
+    .status-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+    .status-dot {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 14px; font-weight: 600; color: var(--paper);
+    }
+    .dot {
+      width: 9px; height: 9px; border-radius: 50%; background: #4ade80;
+      box-shadow: 0 0 0 3px rgba(74,222,128,0.18);
+      animation: pulse 2s ease infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 3px rgba(74,222,128,0.18); }
+      50% { box-shadow: 0 0 0 6px rgba(74,222,128,0.08); }
+    }
+    .status-avail {
+      font-size: 12px; color: var(--muted); line-height: 1.5;
+    }
+    .avail-badge {
+      display: inline-block; margin-top: 0.5rem;
+      padding: 4px 12px; border-radius: 100px;
+      background: rgba(74,222,128,0.1); border: 1px solid rgba(74,222,128,0.25);
+      font-size: 11px; font-weight: 600; color: #4ade80;
+    }
+
+    .card-skills {
+      grid-column: 5 / 13;
+      grid-row: 2;
+      padding: 1.5rem;
+    }
+    .card-title {
+      font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
+      color: var(--muted); margin-bottom: 1rem; font-weight: 600;
+    }
+    .skills-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tag {
+      padding: 5px 13px; border-radius: 100px;
+      font-size: 12px; font-weight: 500;
+      border: 1px solid var(--card-border);
+      color: var(--paper); background: rgba(255,255,255,0.04);
+      transition: all 0.18s;
+      display: inline-flex; align-items: center;
+      gap: 8px;
+    }
+    .skill-tag svg { width: 16px; height: 16px; }
+    .skill-tag:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-glow); }
+    .skill-tag.accent { border-color: rgba(245,158,11,0.3); color: var(--accent); background: var(--accent-glow); }
+    .skill-tag.teal { border-color: rgba(45,212,191,0.3); color: var(--teal); background: var(--teal-dim); }
+
+    .card-exp {
+      grid-column: 1 / 9;
+      grid-row: 3;
+      padding: 1.75rem;
+    }
+    .exp-list { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1rem; }
+    .exp-item {
+      border-left: 2px solid var(--card-border);
+      padding-left: 1.25rem; position: relative;
+    }
+    .exp-item::before {
+      content: ''; position: absolute; left: -5px; top: 5px;
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent); border: 2px solid var(--ink);
+    }
+    .exp-item.teal-dot::before { background: var(--teal); }
+    .exp-period {
+      font-size: 10.5px; color: var(--muted); font-weight: 500;
+      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 3px;
+    }
+    .exp-role { font-size: 15px; font-weight: 700; color: var(--paper); margin-bottom: 2px; }
+    .exp-company {
+      font-size: 13px; font-weight: 500; color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .exp-item.teal-dot .exp-company { color: var(--teal); }
+    .exp-desc { font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+    .exp-desc li { margin-bottom: 3px; list-style: none; padding-left: 0; }
+    .exp-desc li::before { content: '·  '; }
+
+    .card-edu {
+      grid-column: 9 / 13;
+      grid-row: 3;
+      padding: 1.5rem;
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    .edu-logo {
+      width: 42px; height: 42px; border-radius: 10px;
+      background: var(--accent-dim); border: 1px solid rgba(245,158,11,0.2);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .edu-school { font-size: 15px; font-weight: 700; color: var(--paper); line-height: 1.3; }
+    .edu-major { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+    .edu-year {
+      display: inline-block; margin-top: 0.5rem;
+      padding: 3px 10px; border-radius: 100px;
+      background: var(--accent-dim); border: 1px solid rgba(245,158,11,0.2);
+      font-size: 11px; font-weight: 600; color: var(--accent);
+    }
+    .divider { border: none; border-top: 1px solid var(--card-border); }
+    .cert-item { font-size: 12.5px; }
+    .cert-title { font-weight: 600; color: var(--paper); margin-bottom: 2px; }
+    .cert-issuer { color: var(--muted); font-size: 11.5px; }
+
+    .card-contact {
+      grid-column: 1 / 6;
+      grid-row: 4;
+      padding: 1.5rem;
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    .contact-cta {
+      font-family: var(--serif); font-size: 1.5rem; font-style: italic;
+      line-height: 1.3; color: var(--paper);
+    }
+    .contact-list { display: flex; flex-direction: column; gap: 8px; }
+    .contact-row {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 13px; color: var(--muted); text-decoration: none;
+      transition: color 0.18s;
+    }
+    .contact-row:hover { color: var(--paper); }
+    .contact-icon {
+      width: 32px; height: 32px; border-radius: 8px;
+      background: var(--card-bg); border: 1px solid var(--card-border);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-icon svg { width: 14px; height: 14px; }
+
+    .card-xxx {
+      grid-column: 6 / 10;
+      grid-row: 4;
+      padding: 1.5rem;
+    }
+    .lang-item { margin-top: 0.75rem; }
+    .lang-name { font-size: 13px; font-weight: 600; color: var(--paper); margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }
+    .lang-level { font-size: 11px; color: var(--muted); font-weight: 400; }
+    .lang-bar { height: 4px; background: var(--dimmed); border-radius: 100px; overflow: hidden; }
+    .lang-fill { height: 100%; border-radius: 100px; background: var(--accent); }
+    .lang-fill.medium { background: var(--teal); width: 28%; }
+    .lang-fill.native { width: 100%; }
+
+    .card-soft {
+      grid-column: 10 / 13;
+      grid-row: 4;
+      padding: 1.5rem;
+    }
+    .soft-list { display: flex; flex-direction: column; gap: 6px; margin-top: 0.75rem; }
+    .soft-item {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 12.5px; color: var(--muted);
+      padding: 6px 10px; border-radius: 8px;
+      background: rgba(255,255,255,0.025); border: 1px solid var(--card-border);
+    }
+    .soft-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+    }
+    .soft-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .card-footer {
+      grid-column: 1 / 13;
+      grid-row: 5;
+      padding: 1.25rem 1.5rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 0.5rem;
+    }
+    .footer-copy { font-size: 12px; color: var(--muted); }
+    .footer-copy span { color: var(--accent); }
+    .footer-links { display: flex; gap: 1rem; }
+    .footer-links a {
+      font-size: 12px; color: var(--muted); text-decoration: none;
+      transition: color 0.15s;
+    }
+    .footer-links a:hover { color: var(--paper); }
+
+    @media (max-width: 768px) {
+      .bento { grid-template-columns: 1fr; gap: 12px; }
+      .card-hero, .card-foto, .card-status, .card-skills,
+      .card-exp, .card-edu, .card-contact, .card-xxx,
+      .card-soft, .card-footer {
+        grid-column: 1 / -1;
+        grid-row: auto;
+      }
+      .card-foto { min-height: unset; }
+      .card-hero { min-height: unset; }
+      .card-footer { flex-direction: column; align-items: flex-start; }
+    }
+
+    @media (min-width: 769px) and (max-width: 1024px) {
+      .bento { grid-template-columns: repeat(6, 1fr); }
+      .card-hero { grid-column: 1 / 5; }
+      .card-foto { grid-column: 5 / 7; }
+      .card-status { grid-column: 1 / 3; }
+      .card-skills { grid-column: 3 / 7; }
+      .card-exp { grid-column: 1 / 5; }
+      .card-edu { grid-column: 5 / 7; }
+      .card-contact { grid-column: 1 / 4; }
+      .card-xxx { grid-column: 4 / 6; }
+      .card-soft { grid-column: 6 / 7; }
+      .card-footer { grid-column: 1 / 7; }
+    }
+  </style>
 </Layout>
